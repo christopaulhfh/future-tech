@@ -6,265 +6,15 @@
 
   <title>Event Registration</title>
 
+  <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <style>
-
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family:'Poppins',sans-serif;
-      scroll-behavior:smooth;
-    }
-
-    body{
-      background:#0b0b12;
-      color:white;
-    }
-
-    /* NAVBAR */
-
-    nav{
-      width:100%;
-      padding:18px 8%;
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      position:fixed;
-      top:0;
-      left:0;
-      z-index:1000;
-      background:rgba(0,0,0,0.4);
-      backdrop-filter:blur(10px);
-    }
-
-    nav h1{
-      color:#7f5af0;
-      font-size:28px;
-    }
-
-    nav ul{
-      display:flex;
-      gap:30px;
-      list-style:none;
-    }
-
-    nav ul li a{
-      color:white;
-      text-decoration:none;
-      font-size:15px;
-      transition:0.3s;
-    }
-
-    nav ul li a:hover{
-      color:#7f5af0;
-    }
-
-    section{
-      min-height:100vh;
-      padding:110px 8%;
-    }
-
-    /* HOME */
-
-    #home{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      gap:50px;
-      background:
-      radial-gradient(circle at top left,#1c1c35,#0b0b12 60%);
-    }
-
-    .home-text{
-      flex:1;
-    }
-
-    .home-text h2{
-      font-size:60px;
-      line-height:1.1;
-      margin-bottom:20px;
-    }
-
-    .home-text h2 span{
-      color:#7f5af0;
-    }
-
-    .home-text p{
-      color:#b8b8c5;
-      line-height:1.8;
-      margin-bottom:30px;
-      max-width:600px;
-    }
-
-    .btn{
-      display:inline-block;
-      padding:14px 30px;
-      border-radius:12px;
-      background:linear-gradient(135deg,#7f5af0,#2cb67d);
-      color:white;
-      text-decoration:none;
-      font-weight:600;
-      transition:0.3s;
-    }
-
-    .btn:hover{
-      transform:translateY(-3px);
-      box-shadow:0 10px 25px rgba(127,90,240,0.4);
-    }
-
-    .home-image{
-      flex:1;
-      display:flex;
-      justify-content:center;
-    }
-
-    .home-image img{
-      width:100%;
-      max-width:500px;
-      border-radius:25px;
-      box-shadow:0 0 30px rgba(127,90,240,0.3);
-    }
-
-    /* GALLERY */
-
-    .gallery{
-      margin-top:60px;
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:20px;
-    }
-
-    .gallery img{
-      width:100%;
-      height:220px;
-      object-fit:cover;
-      border-radius:18px;
-      transition:0.4s;
-    }
-
-    .gallery img:hover{
-      transform:scale(1.04);
-      box-shadow:0 0 20px rgba(127,90,240,0.4);
-    }
-
-    /* ABOUT */
-
-    #about{
-      background:#11111a;
-    }
-
-    .title{
-      text-align:center;
-      margin-bottom:50px;
-    }
-
-    .title h2{
-      font-size:42px;
-      margin-bottom:10px;
-      color:#7f5af0;
-    }
-
-    .title p{
-      color:#b8b8c5;
-    }
-
-    .about-container{
-      display:flex;
-      gap:40px;
-      align-items:center;
-      flex-wrap:wrap;
-    }
-
-    .about-image{
-      flex:1;
-    }
-
-    .about-image img{
-      width:100%;
-      border-radius:20px;
-    }
-
-    .about-text{
-      flex:1;
-    }
-
-    .about-text h3{
-      font-size:34px;
-      margin-bottom:20px;
-    }
-
-    .about-text p{
-      color:#c7c7d4;
-      line-height:1.9;
-      margin-bottom:20px;
-    }
-
-    /* CONTACT */
-
-    #contact{
-      background:
-      radial-gradient(circle at bottom right,#1c1c35,#0b0b12 60%);
-    }
-
-    .contact-container{
-      max-width:650px;
-      margin:auto;
-      background:#151521;
-      padding:40px;
-      border-radius:25px;
-      box-shadow:0 0 25px rgba(0,0,0,0.4);
-    }
-
-    .input-box{
-      margin-bottom:20px;
-    }
-
-    .input-box input,
-    .input-box textarea{
-      width:100%;
-      padding:15px;
-      border:none;
-      border-radius:12px;
-      background:#1d1d2b;
-      color:white;
-      outline:none;
-    }
-
-    .input-box textarea{
-      resize:none;
-    }
-
-    footer{
-      text-align:center;
-      padding:25px;
-      background:#09090f;
-      color:#888;
-    }
-
-    @media(max-width:900px){
-
-      #home{
-        flex-direction:column;
-        text-align:center;
-      }
-
-      .home-text h2{
-        font-size:42px;
-      }
-
-      .about-container{
-        flex-direction:column;
-      }
-
-    }
-
-  </style>
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- NAVIGATION -->
+  <!-- NAVBAR -->
 
   <nav>
     <h1>FutureTech</h1>
@@ -276,7 +26,7 @@
     </ul>
   </nav>
 
-  <!-- HOME PAGE -->
+  <!-- HOME SECTION -->
 
   <section id="home">
 
@@ -286,11 +36,11 @@
       <p>
         Join innovators, creators, developers, and entrepreneurs
         at the biggest technology event of the year.
-        Experience inspiring talks, AI workshops, startup networking,
-        and futuristic innovations.
       </p>
 
-      <a href="#contact" class="btn">Register Now 🚀</a>
+      <a href="#contact" class="btn">
+        Register Now 🚀
+      </a>
     </div>
 
     <div class="home-image">
@@ -299,13 +49,13 @@
 
   </section>
 
-  <!-- EVENT GALLERY -->
+  <!-- GALLERY -->
 
-  <section>
+  <section class="gallery-section">
 
     <div class="title">
       <h2>Event Gallery</h2>
-      <p>Moments from our previous tech conferences</p>
+      <p>Highlights from previous events</p>
     </div>
 
     <div class="gallery">
@@ -322,13 +72,13 @@
 
   </section>
 
-  <!-- ABOUT PAGE -->
+  <!-- ABOUT -->
 
   <section id="about">
 
     <div class="title">
-      <h2>About The Event</h2>
-      <p>Learn more about our mission and experience</p>
+      <h2>About Event</h2>
+      <p>Technology • Innovation • Networking</p>
     </div>
 
     <div class="about-container">
@@ -342,20 +92,14 @@
         <h3>Innovation Meets Inspiration</h3>
 
         <p>
-          Future Tech Summit brings together the brightest minds
-          in artificial intelligence, cybersecurity, robotics,
-          cloud computing, and startup innovation.
+          Future Tech Summit gathers the brightest minds in AI,
+          cybersecurity, robotics, and startups.
         </p>
 
         <p>
-          Meet industry experts, attend live workshops,
-          build valuable connections, and explore cutting-edge technologies
-          shaping the future.
+          Attend workshops, network with experts,
+          and explore future technologies.
         </p>
-
-        <a href="#contact" class="btn">
-          Join The Experience ✨
-        </a>
 
       </div>
 
@@ -363,36 +107,36 @@
 
   </section>
 
-  <!-- CONTACT PAGE -->
+  <!-- CONTACT -->
 
   <section id="contact">
 
     <div class="title">
       <h2>Contact & Registration</h2>
-      <p>Reserve your seat for the summit today</p>
+      <p>Reserve your seat today</p>
     </div>
 
     <div class="contact-container">
 
-      <form>
+      <form id="registrationForm">
 
         <div class="input-box">
-          <input type="text" placeholder="Your Full Name" required>
+          <input type="text" id="name" placeholder="Your Full Name" required>
         </div>
 
         <div class="input-box">
-          <input type="email" placeholder="Your Email Address" required>
+          <input type="email" id="email" placeholder="Your Email Address" required>
         </div>
 
         <div class="input-box">
-          <input type="tel" placeholder="Phone Number" required>
+          <input type="tel" id="phone" placeholder="Phone Number" required>
         </div>
 
         <div class="input-box">
-          <textarea rows="5" placeholder="Tell us why you want to attend"></textarea>
+          <textarea id="message" rows="5" placeholder="Tell us why you want to attend"></textarea>
         </div>
 
-        <button class="btn" type="submit">
+        <button type="submit" class="btn">
           Submit Registration 🚀
         </button>
 
@@ -402,11 +146,12 @@
 
   </section>
 
-  <!-- FOOTER -->
-
   <footer>
-    © 2026 Future Tech Summit • Designed with Dark UI Theme
+    © 2026 Future Tech Summit
   </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
 
 </body>
 </html>
